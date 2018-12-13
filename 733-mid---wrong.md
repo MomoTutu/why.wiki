@@ -1,4 +1,5 @@
 Problem of this is that it is not ordered, based on the start index.
+Time for this is O(n) + 26*26 n is set 500 this is not fast.
 ```
 class Solution {
     public List<Integer> partitionLabels(String S) {
